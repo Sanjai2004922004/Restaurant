@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ela | Fine Kerala Dining in Thiruvananthapuram</title>
+<meta name="description" content="Ela is a Kerala fine-dining kitchen on Shankumugham Beach. Sunday sadya, chef's tasting and private dining. Reserve online.">
+<meta property="og:title" content="Ela | Fine Kerala Dining">
+<meta property="og:type" content="restaurant">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c1d19;--ink2:#14302a;--leaf:#2b6a4d;--gold:#c9a24b;--gold2:#e4c375;--ivory:#f8f4ea;--paper:#fffdf8;--line:#e4dcc8;--muted:#5d6a64;--chili:#b8321c;
+--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--r:16px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg,iframe{max-width:100%;display:block}a{color:inherit}ul{list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+section{padding:clamp(64px,9vw,120px) 0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem);margin-bottom:18px}
+h2 em,h1 em{font-style:italic;font-weight:300}
+.lead{color:var(--muted);max-width:58ch;font-size:1.08rem}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 .95rem var(--sans);padding:15px 30px;border-radius:999px;border:1.5px solid var(--gold);background:var(--gold);color:var(--ink);text-decoration:none;cursor:pointer;transition:.3s var(--ease)}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.dark:hover{background:var(--ink2)}
+/* photo frames: gradient shows if an image fails */
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--ink2),var(--leaf));border-radius:var(--r)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ph:hover img{transform:scale(1.05)}
+.ph::after{content:attr(data-alt);position:absolute;inset:auto 0 12px 0;text-align:center;color:rgba(255,255,255,.35);font:italic 1rem var(--serif);z-index:0}
+.ph img{position:relative;z-index:1}
+
+/* top bar + header */
+.top{background:var(--ink);color:#d9d2bd;font-size:.85rem;text-align:center;padding:9px 12px}
+.top a{color:var(--gold2);font-weight:700}
+header{position:sticky;top:0;z-index:60;transition:.35s;background:transparent;margin-bottom:-76px}
+header.solid{background:rgba(12,29,25,.94);backdrop-filter:blur(12px);box-shadow:0 8px 30px rgba(0,0,0,.2)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:var(--serif);font-size:1.9rem;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:28px;height:28px}
+.logo small{font:500 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);display:block;margin-top:-4px}
+nav ul{display:flex;gap:30px;align-items:center}
+nav a{color:#fff;text-decoration:none;font-weight:500;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a.on{border-color:var(--gold)}
+nav a.btn{padding:10px 22px;color:var(--ink);border-bottom:1.5px solid var(--gold)}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;position:relative;z-index:80}
+.burger span{position:absolute;left:11px;width:24px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.burger[aria-expanded=true] span:nth-child(1){top:22px;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){top:22px;transform:rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;padding:150px 0 190px;background:var(--ink)}
+.hero .bg{position:absolute;inset:0;background:linear-gradient(120deg,#0c1d19,#1d4a37 60%,#2b6a4d);overflow:hidden}
+.hero .bg img{width:100%;height:100%;object-fit:cover;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,20,17,.88),rgba(8,20,17,.45) 60%,rgba(8,20,17,.25)),linear-gradient(0deg,rgba(8,20,17,.7),transparent 40%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .tagline{display:inline-block;border:1px solid rgba(228,195,117,.6);color:var(--gold2);padding:6px 16px;border-radius:99px;font-size:.85rem;margin-bottom:26px}
+.hero h1{font-size:clamp(2.9rem,8vw,6.6rem);max-width:12ch;margin-bottom:24px}
+.hero p{max-width:50ch;font-size:1.15rem;color:#e8e2d0;margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.quick{position:absolute;z-index:3;left:50%;bottom:-54px;transform:translateX(-50%);width:min(1060px,92%);background:var(--paper);color:var(--ink);border-radius:20px;padding:20px 24px;box-shadow:0 30px 60px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(3,1fr) auto;gap:16px;align-items:end}
+.quick label{display:block;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+.quick input,.quick select{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.heroWrap{position:relative}
+.scroll{position:absolute;left:50%;bottom:104px;transform:translateX(-50%);z-index:2;width:26px;height:42px;border:2px solid rgba(255,255,255,.6);border-radius:14px}
+.scroll::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.8s infinite}
+@keyframes sc{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(14px)}}
+
+/* press strip */
+.press{padding:110px 0 44px;border-bottom:1px solid var(--line)}
+.press .row{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 52px;color:#8a8470;font:italic 1.25rem var(--serif)}
+.press p{text-align:center;font-size:.85rem;color:var(--muted);margin-bottom:16px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.collage{position:relative;padding-bottom:70px}
+.collage .a{aspect-ratio:4/5;width:78%}
+.collage .b{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1;border:10px solid var(--paper)}
+.seal{position:absolute;left:-10px;bottom:14px;width:128px;height:128px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;text-align:center;font:600 1rem/1.15 var(--serif);padding:14px;z-index:3;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.about p{color:var(--muted);margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.stats b{font:400 clamp(2rem,4vw,3rem)/1 var(--serif);display:block;color:var(--leaf)}
+.stats span{font-size:.88rem;color:var(--muted)}
+
+/* signature */
+.sig{background:var(--ivory)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
+.dcard{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);transition:.35s var(--ease);display:flex;flex-direction:column}
+.dcard:hover{transform:translateY(-8px);box-shadow:0 24px 40px rgba(12,29,25,.12)}
+.dcard .ph{aspect-ratio:1;border-radius:0}
+.dcard div.t{padding:20px 22px 24px}
+.dcard h3{font-size:1.35rem;margin-bottom:6px}
+.dcard p{font-size:.93rem;color:var(--muted)}
+.dcard .pr{margin-top:12px;font-weight:700;color:var(--leaf)}
+
+/* menu */
+.menu{background:var(--ink);color:#f3eedd}
+.menu h2{color:#fff}.menu .lead{color:#b9c2b8}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:34px 0 44px}
+.tabs button{font:500 .95rem var(--sans);padding:11px 24px;border-radius:99px;border:1px solid #476058;background:transparent;color:#dfe5da;cursor:pointer;transition:.25s}
+.tabs button:hover{border-color:var(--gold)}
+.tabs button[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
+.item{padding:22px 0;border-bottom:1px solid #284a41;animation:fi .5s var(--ease) both}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.item .row{display:flex;gap:12px;align-items:baseline}
+.item h3{font-size:1.35rem;color:#fff}
+.item .dots{flex:1;border-bottom:1px dotted #4d6d63;transform:translateY(-5px);min-width:20px}
+.item .price{color:var(--gold2);font-weight:700}
+.item p{color:#a9b6ad;font-size:.95rem;margin-top:3px}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;padding:1px 8px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.tag.v{background:#cfe7d1;color:#1a5a2d}.tag.s{background:#f5cfc6;color:#8f2412}.tag.c{background:#f6e2ae;color:#6f4b00}
+.note{margin-top:32px;font-size:.88rem;color:#8fa096;text-align:center}
+
+/* experiences */
+.exp{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.ecard{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:.35s var(--ease)}
+.ecard:hover{box-shadow:0 26px 50px rgba(12,29,25,.14);transform:translateY(-6px)}
+.ecard .ph{aspect-ratio:4/3;border-radius:0}
+.ecard .t{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.ecard h3{font-size:1.7rem;margin-bottom:4px}
+.when{color:var(--chili);font-weight:700;font-size:.9rem;margin-bottom:12px}
+.ecard p{color:var(--muted);font-size:.97rem}
+.ecard ul{margin:16px 0 20px;font-size:.93rem;color:var(--muted)}
+.ecard li{padding:5px 0 5px 24px;position:relative}
+.ecard li::before{content:"";position:absolute;left:0;top:13px;width:12px;height:7px;border-left:2px solid var(--leaf);border-bottom:2px solid var(--leaf);transform:rotate(-45deg)}
+.ecard .pr{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:18px;border-top:1px solid var(--line);font:400 1.6rem var(--serif)}
+.ecard .pr small{font:400 .85rem var(--sans);color:var(--muted)}
+
+/* gallery */
+.gal{background:var(--ivory)}
+.mason{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px;margin-top:46px}
+.mason .ph{cursor:zoom-in;border:0;padding:0;width:100%;height:100%}
+.mason .ph:nth-child(1),.mason .ph:nth-child(6){grid-row:span 2}
+.mason .ph:nth-child(4){grid-column:span 2}
+.lb{position:fixed;inset:0;background:rgba(5,12,10,.93);z-index:100;display:none;place-items:center;padding:24px}
+.lb.open{display:grid}
+.lb img{max-height:86vh;max-width:92vw;border-radius:10px;object-fit:contain}
+.lb button{position:absolute;top:18px;right:22px;width:48px;height:48px;border-radius:50%;border:1px solid #5c7a70;background:transparent;color:#fff;font-size:1.6rem;cursor:pointer}
+
+/* chef */
+.chef{background:var(--ink2);color:#fff}
+.chef .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,6vw,90px);align-items:center}
+.chef .ph{aspect-ratio:4/5}
+.chef blockquote{font:italic 300 clamp(1.5rem,3vw,2.2rem)/1.35 var(--serif);margin-bottom:26px;color:#f4ecd4}
+.chef p{color:#b9c8bf;margin-bottom:14px}
+.sign{font:italic 1.9rem var(--serif);color:var(--gold2);margin-top:20px}
+
+/* reviews */
+.rev .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.stars{color:var(--gold);letter-spacing:3px;margin-bottom:14px}
+.rcard p{font:400 1.2rem/1.5 var(--serif);margin-bottom:22px}
+.who{display:flex;gap:12px;align-items:center;font-size:.9rem}
+.av{width:44px;height:44px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font-weight:700}
+.who span{display:block;color:var(--muted);font-size:.82rem}
+.score{display:flex;justify-content:center;gap:42px;margin-top:40px;flex-wrap:wrap}
+.score b{font:400 2.2rem var(--serif);color:var(--leaf);display:block;text-align:center}
+.score span{font-size:.85rem;color:var(--muted)}
+
+/* faq */
+.faq{background:var(--ivory)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px)}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font:400 1.3rem var(--serif);list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:300 1.8rem/1 var(--sans);color:var(--leaf);transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:60ch}
+
+/* reserve */
+.reserve{background:linear-gradient(rgba(12,29,25,.9),rgba(12,29,25,.92)),var(--ink);color:#fff}
+.reserve .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.reserve h2{color:#fff}.reserve .lead{color:#b9c8bf}
+.reserve li{padding:14px 0;border-bottom:1px solid #284a41;color:#c9d4cc;font-size:.97rem}
+.reserve ul{margin-top:26px}
+form,.done{background:var(--paper);color:var(--ink);border-radius:20px;padding:clamp(24px,4vw,40px)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fld{margin-bottom:18px}
+label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+form input,form select,form textarea{width:100%;font:inherit;padding:13px 15px;border:1.5px solid #cfc7b0;border-radius:12px;background:#fff;color:var(--ink)}
+form input:focus,form select:focus,form textarea:focus,.quick input:focus,.quick select:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--ink)}
+.err{color:var(--chili);font-size:.84rem;min-height:1.2em;margin-top:4px}
+.invalid{border-color:var(--chili)!important}
+.step{display:flex;align-items:center;border:1.5px solid #cfc7b0;border-radius:12px;background:#fff;overflow:hidden}
+.step button{width:52px;height:48px;border:0;background:transparent;font-size:1.3rem;cursor:pointer}
+.step button:hover{background:var(--ivory)}
+.step output{flex:1;text-align:center;font-weight:700}
+form .btn{width:100%}
+.done{display:none;text-align:center;padding:54px 32px}
+.done.show{display:block;animation:fi .5s}
+.done svg{width:68px;margin:0 auto 18px}
+.done h3{font-size:2.1rem;margin-bottom:10px}.done p{color:var(--muted);margin-bottom:8px}
+.ref{display:inline-block;margin:14px 0 24px;padding:8px 20px;border:2px dashed var(--leaf);border-radius:10px;font-weight:700;letter-spacing:.1em;color:var(--leaf)}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px)}
+.hours{width:100%;border-collapse:collapse;margin:18px 0}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:var(--leaf);font-weight:700}
+.badge{display:inline-block;padding:6px 16px;border-radius:99px;font-weight:700;font-size:.85rem}
+.badge.open{background:#d3ead6;color:#1a5a2d}.badge.closed{background:#f5d4cc;color:#8f2412}
+.addr{font-style:normal;color:var(--muted);margin-top:22px}
+.addr a{font-weight:700;color:var(--ink)}
+.map{border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--ivory);border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0}
+
+/* newsletter + footer */
+.news{background:var(--gold);padding:56px 0}
+.news .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.news h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:0;max-width:20ch}
+.nf{display:flex;gap:10px;flex:1;min-width:280px;max-width:480px}
+.nf input{flex:1;font:inherit;padding:14px 18px;border:0;border-radius:99px;min-width:0}
+footer.site{background:var(--ink);color:#aebbb2;padding:70px 0 28px;font-size:.93rem}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer.site h4{color:#fff;font:400 1.2rem var(--serif);margin-bottom:14px}
+footer.site li{padding:4px 0}
+footer.site a{text-decoration:none;transition:.2s}footer.site a:hover{color:var(--gold2)}
+.soc{display:flex;gap:10px;margin-top:16px}
+.soc a{width:40px;height:40px;border:1px solid #3a574e;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.legal{border-top:1px solid #234038;margin-top:44px;padding-top:22px;font-size:.84rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.toTop{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:0;background:var(--gold);color:var(--ink);font-size:1.2rem;font-weight:700;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:40}
+.toTop.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(26px);transition:.9s var(--ease)}.rv.in{opacity:1;transform:none}
+
+@media(max-width:1000px){
+  .grid4{grid-template-columns:repeat(2,1fr)}
+  .exp,.rev .grid3{grid-template-columns:1fr}
+  .about .wrap,.chef .wrap,.faq .wrap,.reserve .wrap,.visit .wrap{grid-template-columns:1fr}
+  .chef .ph{max-width:420px}
+  .items{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr}
+  .mason{grid-template-columns:repeat(2,1fr);grid-auto-rows:190px}
+  .mason .ph:nth-child(4){grid-column:span 2}
+  .quick{grid-template-columns:1fr 1fr;bottom:-130px}
+  .press{padding-top:170px}
+  .scroll{display:none}
+}
+@media(max-width:860px){
+  .burger{display:block}
+  nav{position:fixed;inset:0 0 0 auto;width:min(340px,86vw);background:var(--ink);transform:translateX(100%);transition:.4s var(--ease);padding:96px 30px 30px;z-index:70}
+  nav.open{transform:none;box-shadow:-20px 0 60px rgba(0,0,0,.4)}
+  nav ul{flex-direction:column;align-items:stretch;gap:0}
+  nav li{border-bottom:1px solid #23413a}
+  nav a{display:block;padding:16px 0;font-size:1.1rem;border:0}
+  nav a.btn{margin-top:22px;text-align:center;justify-content:center}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  .grid4,.f2,.fg{grid-template-columns:1fr}
+  .hero{padding-bottom:250px}
+  .quick{grid-template-columns:1fr;bottom:-215px;padding:18px}
+  .press{padding-top:250px}
+  .stats{gap:10px}
+  .collage .a{width:84%}.seal{width:104px;height:104px;font-size:.85rem}
+  .mason{grid-auto-rows:150px;gap:10px}
+  .nf{flex-direction:column}.nf .btn{width:100%}
+  .legal{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="top">Sunday sadya is now booking for December. <a href="#reserve">Reserve a table</a></div>
+<header id="hdr">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="Ela, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28C4 14 14 4 28 4c0 14-10 24-24 24Z" fill="#c9a24b"/><path d="M6 26C13 18 19 12 26 6" stroke="#0c1d19" stroke-width="1.6" fill="none"/></svg>
+      <span>Ela<small>Kerala Kitchen</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">Our story</a></li>
+        <li><a href="#signature">Signature</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#reserve" class="btn">Book a table</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="heroWrap">
+<section class="hero">
+  <div class="bg"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=75" alt="" onerror="this.remove()"></div>
+  <div class="wrap">
+    <span class="tagline">Coastal Kerala cooking, since 2019</span>
+    <h1>The coast, <em>served on a leaf.</em></h1>
+    <p>Harbour-fresh fish, hand-ground masalas and cold-pressed coconut oil. Ela is where grandmother's recipes meet a fine-dining table, beside the Arabian Sea.</p>
+    <div class="cta"><a href="#reserve" class="btn">Reserve a table</a><a href="#menu" class="btn line">Explore the menu</a></div>
+  </div>
+  <div class="scroll" aria-hidden="true"></div>
+</section>
+<form class="quick" id="quick" aria-label="Quick booking" novalidate>
+  <div><label for="qd">Date</label><input type="date" id="qd"></div>
+  <div><label for="qt">Time</label><select id="qt"><option value="7:00 pm">7:00 pm</option><option value="12:30 pm">12:30 pm</option><option value="1:30 pm">1:30 pm</option><option value="8:00 pm">8:00 pm</option><option value="9:00 pm">9:00 pm</option></select></div>
+  <div><label for="qg">Guests</label><select id="qg"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+  <button class="btn dark" type="submit">Check availability</button>
+</form>
+</div>
+
+<section class="press" aria-label="Press">
+  <div class="wrap"><p>As featured in</p>
+    <div class="row"><span>The Hindu</span><span>Condé Nast Traveller</span><span>Times Food Guide</span><span>Lonely Planet</span><span>Outlook Traveller</span></div></div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="collage rv">
+      <div class="ph a" data-alt="The dining room"><img loading="lazy" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=75" alt="Ela dining room with warm lighting" onerror="this.remove()"></div>
+      <div class="ph b" data-alt="From the pass"><img loading="lazy" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=75" alt="A plated dish from the kitchen" onerror="this.remove()"></div>
+      <div class="seal">Best new<br>restaurant<br>2023</div>
+    </div>
+    <div class="rv">
+      <h2>Our grandmothers cooked this way. <em>We kept notes.</em></h2>
+      <p>Ela means leaf in Malayalam. For centuries a Kerala meal has been served on one, and it shapes how we cook: nothing reaches the table that you could not eat with your fingers.</p>
+      <p>Chef Anitha Menon grew up beside her grandmother in Alappuzha. She opened Ela in 2019 to show that home cooking can be precise without losing its soul. Fish is bought from the harbour at six, masalas are roasted and ground each morning, and every dish is cooked to order.</p>
+      <div class="stats">
+        <div><b data-count="7">0</b><span>Years open</span></div>
+        <div><b data-count="38">0</b><span>Dishes on the menu</span></div>
+        <div><b data-count="12">0</b><span>Local farms and boats</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sig" id="signature">
+  <div class="wrap center">
+    <h2 class="rv">Four dishes people <em>come back for</em></h2>
+    <p class="lead rv">Ordered at almost every table. Start here if it is your first visit.</p>
+    <div class="grid4" id="sig"></div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap center">
+    <h2>The menu</h2>
+    <p class="lead">Short and seasonal. Dishes change with the catch.</p>
+    <div class="tabs" role="tablist" aria-label="Menu categories" id="tabs"></div>
+    <div class="items" id="items" role="tabpanel" style="text-align:left" aria-live="polite"></div>
+    <p class="note"><span class="tag v">V</span> vegetarian &nbsp; <span class="tag s">S</span> spicy &nbsp; <span class="tag c">C</span> contains coconut. Tell us about allergies before ordering. Prices include GST.</p>
+  </div>
+</section>
+
+<section id="experiences">
+  <div class="wrap center">
+    <h2 class="rv">Three ways to <em>dine with us</em></h2>
+    <p class="lead rv">Order from the menu any evening, or choose a set meal and let the kitchen decide.</p>
+    <div class="exp" style="text-align:left" id="exp"></div>
+  </div>
+</section>
+
+<section class="gal" id="gallery">
+  <div class="wrap center">
+    <h2 class="rv">A look <em>inside Ela</em></h2>
+    <p class="lead rv">The room, the kitchen and the sea at the end of the road.</p>
+    <div class="mason" id="mason"></div>
+  </div>
+</section>
+
+<section class="chef">
+  <div class="wrap">
+    <div class="ph rv" data-alt="Chef Anitha Menon"><img loading="lazy" src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=75" alt="Chef plating a dish" onerror="this.remove()"></div>
+    <div class="rv">
+      <h2>Meet the chef</h2>
+      <blockquote>"A good curry is better on the second day. A good host never makes you wait for the first."</blockquote>
+      <p>Anitha trained at the Taj Group's Kovalam kitchens and spent three years cooking in Kochi and London before coming home. She still ferments the appam batter herself, every night.</p>
+      <p>Her team of eleven includes two cooks who began as dishwashers, and a spice master who roasts and grinds each batch of masala by hand.</p>
+      <div class="sign">Anitha Menon</div>
+    </div>
+  </div>
+</section>
+
+<section class="rev" id="reviews">
+  <div class="wrap center">
+    <h2 class="rv">Kind words <em>from our tables</em></h2>
+    <div class="grid3" style="text-align:left">
+      <article class="rcard rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>The karimeen pollichathu tasted like my mother's, only with better timing. We came for a birthday and stayed until the lights went down.</p><div class="who"><div class="av">MN</div><div>Meera Nair<span>Family dinner, October</span></div></div></article>
+      <article class="rcard rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>Sunday sadya is the best value in the city. Every dish is distinct, and the staff explain the order without making a performance of it.</p><div class="who"><div class="av">RV</div><div>Rahul Varghese<span>Local Guide, Google</span></div></div></article>
+      <article class="rcard rv"><div class="stars" aria-label="5 stars">★★★★★</div><p>Confident, beautiful cooking. Book the courtyard, and ask for the ularthiyathu even if it is not on the menu that day.</p><div class="who"><div class="av">ST</div><div>Sara Thomas<span>Visiting from Bengaluru</span></div></div></article>
+    </div>
+    <div class="score"><div><b>4.8</b><span>Google, 1,240 reviews</span></div><div><b>4.7</b><span>Tripadvisor</span></div><div><b>#2</b><span>Of 640 in Thiruvananthapuram</span></div></div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div><h2>Before you <em>visit</em></h2><p class="lead">Quick answers to what guests ask most. Anything else, call us.</p></div>
+    <div>
+      <details open><summary>Do you take walk-ins?</summary><p>Yes, when tables are free. Friday and Saturday evenings fill up a week ahead, so we recommend booking.</p></details>
+      <details><summary>Can you cater for vegetarians, vegans and allergies?</summary><p>About half the menu is vegetarian and many dishes can be made vegan. Tell us about allergies when you book and the chef will plan around them.</p></details>
+      <details><summary>Is there parking?</summary><p>We have a free car park for 25 vehicles behind the restaurant, with a valet on weekends.</p></details>
+      <details><summary>Do you offer a children's menu?</summary><p>Yes. The kids' leaf has smaller, milder portions, and high chairs are available on request.</p></details>
+      <details><summary>What is your cancellation policy?</summary><p>Cancel up to four hours ahead at no charge. Chef's tasting and private dining need 48 hours' notice.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="wrap">
+    <div>
+      <h2>Reserve <em>a table</em></h2>
+      <p class="lead">Tell us when and how many. We confirm by phone within two hours of opening time.</p>
+      <ul><li>Tables are held for 15 minutes after your booking time.</li><li>Parties of nine or more, please call +91 471 555 0142.</li><li>Courtyard seating depends on weather. Tell us if you prefer indoors.</li></ul>
+    </div>
+    <div>
+      <form id="form" novalidate>
+        <div class="f2">
+          <div class="fld"><label for="name">Full name</label><input id="name" autocomplete="name" required><div class="err" data-for="name"></div></div>
+          <div class="fld"><label for="phone">Mobile number</label><input id="phone" type="tel" autocomplete="tel" placeholder="98470 12345" required><div class="err" data-for="phone"></div></div>
+        </div>
+        <div class="f2">
+          <div class="fld"><label for="date">Date</label><input id="date" type="date" required><div class="err" data-for="date"></div></div>
+          <div class="fld"><label for="time">Time</label><select id="time" required><option value="">Choose a time</option></select><div class="err" data-for="time"></div></div>
+        </div>
+        <div class="f2">
+          <div class="fld"><label id="gl">Guests</label><div class="step" role="group" aria-labelledby="gl"><button type="button" id="gm" aria-label="Fewer guests">−</button><output id="gout" aria-live="polite">2</output><button type="button" id="gp" aria-label="More guests">+</button></div></div>
+          <div class="fld"><label for="occ">Occasion</label><select id="occ"><option>Just dinner</option><option>Birthday</option><option>Anniversary</option><option>Business</option></select></div>
+        </div>
+        <div class="fld"><label for="notes">Allergies or requests (optional)</label><textarea id="notes" rows="3"></textarea></div>
+        <button class="btn" type="submit">Request booking</button>
+      </form>
+      <div class="done" id="done" role="status" tabindex="-1">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#d3ead6"/><path d="M19 33l9 9 17-20" stroke="#1a5a2d" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Request received</h3><p id="sum"></p><div class="ref" id="ref"></div><br>
+        <button class="btn dark" id="again" type="button">Make another booking</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>Find us <em>by the sea</em></h2>
+      <span class="badge" id="status"></span>
+      <table class="hours" id="hours" aria-label="Opening hours">
+        <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        <tr data-d="2"><td>Tuesday to Thursday</td><td>12:00 to 3:00 pm · 6:30 to 10:30 pm</td></tr>
+        <tr data-d="5"><td>Friday and Saturday</td><td>12:00 to 3:00 pm · 6:30 to 11:30 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>12:30 to 3:30 pm · 6:30 to 10:00 pm</td></tr>
+      </table>
+      <address class="addr">14 Beach Road, Shankumugham<br>Thiruvananthapuram, Kerala 695 007<br><a href="tel:+914715550142">+91 471 555 0142</a><br><a href="mailto:hello@ela.example">hello@ela.example</a></address>
+      <p style="margin-top:22px"><a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Shankumugham+Beach+Thiruvananthapuram" target="_blank" rel="noopener">Get directions</a></p>
+    </div>
+    <div class="map"><iframe title="Map of Shankumugham Beach, Thiruvananthapuram" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Shankumugham+Beach+Thiruvananthapuram&output=embed"></iframe></div>
+  </div>
+</section>
+
+<section class="news">
+  <div class="wrap">
+    <h2>Seasonal menus and event invitations, once a month.</h2>
+    <form class="nf" id="nf" novalidate><input type="email" id="ne" placeholder="Your email address" aria-label="Email address" required><button class="btn dark" type="submit">Subscribe</button></form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fg">
+      <div><a href="#top" class="logo">Ela</a><p style="max-width:34ch;margin-top:10px">Coastal Kerala cooking on a banana leaf. Shankumugham Beach, Thiruvananthapuram.</p>
+        <div class="soc"><a href="#" aria-label="Instagram">Ig</a><a href="#" aria-label="Facebook">Fb</a><a href="#" aria-label="YouTube">Yt</a></div></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">Our story</a></li><li><a href="#menu">Menu</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
+      <div><h4>Dine</h4><ul><li><a href="#experiences">Sunday sadya</a></li><li><a href="#experiences">Chef's tasting</a></li><li><a href="#experiences">Private dining</a></li><li><a href="#reserve">Reservations</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>+91 471 555 0142</li><li>hello@ela.example</li><li>Tue to Sun, 12 pm to late</li></ul></div>
+    </div>
+    <div class="legal"><span>© <span id="yr"></span> Ela Kitchen. A fictional restaurant, built as a portfolio demo.</span><span>Privacy · Terms</span></div>
+  </div>
+</footer>
+<button class="toTop" id="toTop" aria-label="Back to top">↑</button>
+<div class="lb" id="lb" role="dialog" aria-label="Image viewer"><button id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></div>
+
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+var U=function(id,w){return "https://images.unsplash.com/photo-"+id+"?auto=format&fit=crop&w="+(w||800)+"&q=75"};
+function ph(id,alt,w,cls){return '<div class="ph '+(cls||'')+'" data-alt="'+alt+'"><img loading="lazy" src="'+U(id,w)+'" alt="'+alt+'" onerror="this.remove()"></div>'}
+
+/* signature dishes */
+var SIG=[["1565557623262-b51c2513a641","Karimeen pollichathu","Pearl spot fish, masala-rubbed and steamed in banana leaf.","₹520"],["1585937421612-70a008356fbe","Meen curry","Kudampuli-soured fish curry served in a clay pot.","₹560"],["1631452180519-c014fe946bc7","Malabar biryani","Kaima rice, slow-cooked chicken, fried onion.","₹450"],["1567188040759-fb8a883dc6d8","Sadya classic","Twenty-three dishes served in order on one leaf.","₹950"]];
+$("#sig").innerHTML=SIG.map(function(d){return '<article class="dcard rv">'+ph(d[0],d[1],600)+'<div class="t"><h3>'+d[1]+'</h3><p>'+d[2]+'</p><div class="pr">'+d[3]+'</div></div></article>'}).join("");
+
+/* experiences */
+var EXP=[["1517248135467-4c7edcad34c4","Sunday sadya","Every Sunday, 12:30 to 3:30 pm","Twenty-three dishes on one leaf, finished with two payasams.",["Unlimited rice and sambar","Vegetarian, with a fish add-on","Seated in the courtyard"],"₹950"],["1559339352-11d035aa65de","Chef's tasting","Friday and Saturday, 7:30 pm","Seven courses that follow the monsoon coast, from backwater to hills.",["Seven courses and a dessert","Optional drink pairing","Book 48 hours ahead"],"₹2,400"],["1555244162-803834f70033","Private dining","Groups of 10 to 24","Our upstairs room has its own pass. Birthdays, reunions and small corporate dinners.",["Custom menu with the chef","Dedicated host","Projector and sound"],"From ₹1,600"]];
+$("#exp").innerHTML=EXP.map(function(e){return '<article class="ecard rv">'+ph(e[0],e[1],800)+'<div class="t"><h3>'+e[1]+'</h3><div class="when">'+e[2]+'</div><p>'+e[3]+'</p><ul>'+e[4].map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul><div class="pr">'+e[5]+'<small>per person</small></div></div></article>'}).join("");
+
+/* gallery */
+var GAL=["1517248135467-4c7edcad34c4","1414235077428-338989a2e8c0","1555396273-367ea4eb4db5","1565557623262-b51c2513a641","1504674900247-0877df9cc836","1559339352-11d035aa65de","1546069901-ba9599a7e63c","1567188040759-fb8a883dc6d8"];
+$("#mason").innerHTML=GAL.map(function(g,i){return '<button class="ph" data-big="'+U(g,1600)+'" data-alt="Ela gallery '+(i+1)+'" aria-label="Open photo '+(i+1)+'"><img loading="lazy" src="'+U(g,700)+'" alt="Ela gallery photo '+(i+1)+'" onerror="this.remove()"></button>'}).join("");
+var lb=$("#lb"),lbi=$("#lbi");
+$$("#mason .ph").forEach(function(b){b.addEventListener("click",function(){if(!$("img",b))return;lbi.src=b.dataset.big;lb.classList.add("open");$("#lbx").focus()})});
+function closeLb(){lb.classList.remove("open");lbi.removeAttribute("src")}
+lb.addEventListener("click",function(e){if(e.target!==lbi)closeLb()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLb()});
+
+/* menu */
+var MENU={"Starters":[["Unniyappam chaat","Sweet-savoury rice fritters, tamarind, yoghurt, pomegranate","240","v"],["Karimeen pollichathu","Pearl spot fish, masala-rubbed, steamed in banana leaf","520","s"],["Kozhi varuthathu","Crisp pepper chicken with fried curry leaf","360","s"],["Tender coconut ceviche","Seer fish, green chilli, lime, tender coconut","420","c"],["Raw banana bajji","Gram flour batter, mint chutney","210","v"],["Beetroot pachadi","Beetroot in mustard-coconut yoghurt","190","vc"]],
+"Mains":[["Meen curry","Kudampuli fish curry, clay pot, red rice","560","s"],["Prawn mango curry","Tiger prawns, raw mango, turmeric coconut gravy","680","c"],["Beef ularthiyathu","Slow-roasted beef, coconut slivers, black pepper","520","s"],["Duck roast","Slow-cooked duck, onion, whole spices, appam","640","s"],["Avial","Seasonal vegetables in coconut-yoghurt sauce","340","vc"],["Malabar biryani","Kaima rice, chicken, fried onion, raita","450",""]],
+"Sadya":[["Sadya classic","Rice, parippu, sambar, rasam, thoran, olan, pachadi, pickles, two payasams","950","vc"],["Sadya with fish","Classic sadya plus karimeen fry and meen curry","1250","sc"],["Kids' leaf","Smaller portions, mild flavours, one payasam","520","v"]],
+"Desserts":[["Parippu payasam","Mung dal, jaggery, coconut milk, ghee cashews","220","vc"],["Elaneer pudding","Tender coconut custard, palm sugar","240","vc"],["Banana halwa","Nendran banana, ghee, cardamom, vanilla ice cream","260","v"]],
+"Drinks":[["Sulaimani","Black tea, lemon, cardamom, clove","110","v"],["Kokum and mint cooler","House syrup, soda, black salt","160","v"],["Filter coffee","Chikmagalur beans, brass tumbler","120","v"],["Toddy shrub","Non-alcoholic. Palm vinegar, ginger, soda","190","v"]]};
+var TG={v:"v",s:"s",c:"c"},tabs=$("#tabs"),items=$("#items"),cats=Object.keys(MENU);
+cats.forEach(function(c,i){var b=document.createElement("button");b.textContent=c;b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0);b.onclick=function(){show(c)};tabs.appendChild(b)});
+function show(c){$$("button",tabs).forEach(function(b){b.setAttribute("aria-selected",b.textContent===c)});
+items.innerHTML=MENU[c].map(function(d,i){var t=d[3].split("").filter(Boolean).map(function(k){return '<span class="tag '+k+'">'+k.toUpperCase()+'</span>'}).join("");
+return '<div class="item" style="animation-delay:'+i*50+'ms"><div class="row"><h3>'+d[0]+t+'</h3><span class="dots"></span><span class="price">₹'+(+d[2]).toLocaleString("en-IN")+'</span></div><p>'+d[1]+'</p></div>'}).join("")}
+show(cats[0]);
+
+/* nav, header, spy, top button */
+var hdr=$("#hdr"),burger=$("#burger"),nav=$("#nav"),up=$("#toTop");
+function onScroll(){hdr.classList.toggle("solid",scrollY>60);up.classList.toggle("show",scrollY>800)}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+burger.onclick=function(){var o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o);document.body.style.overflow=o?"hidden":""};
+$$("a",nav).forEach(function(a){a.onclick=function(){nav.classList.remove("open");burger.setAttribute("aria-expanded","false");document.body.style.overflow=""}});
+up.onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+var links=$$("nav a[href^='#']:not(.btn)");
+var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id)})})},{rootMargin:"-45% 0px -50% 0px"});
+$$("main section[id]").forEach(function(s){spy.observe(s)});
+
+/* reveal + counters */
+var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");rv.unobserve(e.target)}})},{threshold:.12});
+$$(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*90+"ms";rv.observe(el)});
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,end=+el.dataset.count,t0;function f(t){t0=t0||t;var p=Math.min((t-t0)/1300,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f);co.unobserve(el)})},{threshold:.6});
+$$("[data-count]").forEach(function(n){co.observe(n)});
+
+/* reservation */
+var dateEl=$("#date"),timeEl=$("#time"),form=$("#form"),done=$("#done"),guests=2;
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+var t0=new Date(),mx=new Date();mx.setDate(mx.getDate()+60);
+[dateEl,$("#qd")].forEach(function(el){el.min=iso(t0);el.max=iso(mx)});
+function slots(){var d=dateEl.value?new Date(dateEl.value+"T00:00"):null;timeEl.innerHTML='<option value="">Choose a time</option>';if(!d)return;var day=d.getDay();
+if(day===1){timeEl.innerHTML='<option value="">Closed on Mondays</option>';return}
+var lunch=day===0?[12.5,15]:[12,14.5],dinner=[18.5,(day===5||day===6)?23:21.5],out=[];
+[lunch,dinner].forEach(function(r){for(var h=r[0];h<=r[1];h+=.5)out.push(h)});
+out.forEach(function(h){var hh=Math.floor(h),m=h%1?"30":"00",ap=hh>=12?"pm":"am",h12=hh>12?hh-12:hh,o=document.createElement("option");o.value=o.textContent=h12+":"+m+" "+ap;timeEl.appendChild(o)})}
+dateEl.onchange=slots;
+$("#gm").onclick=function(){guests=Math.max(1,guests-1);$("#gout").textContent=guests};
+$("#gp").onclick=function(){guests=Math.min(8,guests+1);$("#gout").textContent=guests};
+function err(id,m){var e=$('.err[data-for="'+id+'"]');e.textContent=m||"";$("#"+id).classList.toggle("invalid",!!m);return !m}
+function validate(){var ok=true;
+ok=err("name",$("#name").value.trim().length<2?"Enter your full name.":"")&&ok;
+ok=err("phone",/^(\+91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}$/.test($("#phone").value.trim())?"":"Enter a valid 10-digit Indian mobile number.")&&ok;
+ok=err("date",dateEl.value?"":"Choose a date.")&&ok;
+ok=err("time",timeEl.value?"":"Choose a time.")&&ok;return ok}
+$$("#form input,#form select").forEach(function(f){f.addEventListener("blur",function(){if(f.required)validate()})});
+form.addEventListener("submit",function(e){e.preventDefault();if(!validate()){var b=$(".invalid",form);if(b)b.focus();return}
+var d=new Date(dateEl.value+"T00:00").toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"});
+$("#sum").textContent="Thank you, "+$("#name").value.trim().split(" ")[0]+". We have a table for "+guests+(guests>1?" guests":" guest")+" on "+d+" at "+timeEl.value+" pencilled in. We will call "+$("#phone").value.trim()+" to confirm.";
+$("#ref").textContent="ELA-"+Math.random().toString(36).slice(2,7).toUpperCase();
+form.style.display="none";done.classList.add("show");done.focus()});
+$("#again").onclick=function(){form.reset();guests=2;$("#gout").textContent=2;slots();done.classList.remove("show");form.style.display="";$("#name").focus()};
+/* hero quick booking pre-fills the full form */
+$("#quick").addEventListener("submit",function(e){e.preventDefault();
+if($("#qd").value){dateEl.value=$("#qd").value;slots();
+$$("option",timeEl).some(function(o){if(o.value===$("#qt").value){timeEl.value=o.value;return true}})}
+guests=+$("#qg").value;$("#gout").textContent=guests;
+$("#reserve").scrollIntoView({behavior:"smooth"});setTimeout(function(){$("#name").focus({preventScroll:true})},700)});
+
+/* newsletter */
+$("#nf").addEventListener("submit",function(e){e.preventDefault();var i=$("#ne");
+if(!/^\S+@\S+\.\S+$/.test(i.value.trim())){i.focus();i.placeholder="Enter a valid email";i.value="";return}
+this.innerHTML='<strong>You are on the list. See you soon.</strong>'});
+
+/* open now */
+(function(){var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,row=d===1?"1":d===0?"0":(d===5||d===6)?"5":"2";
+$$("#hours tr").forEach(function(r){r.classList.toggle("today",r.dataset.d===row)});
+var o=false;if(d===0)o=(h>=12.5&&h<15.5)||(h>=18.5&&h<22);else if(d===5||d===6)o=(h>=12&&h<15)||(h>=18.5&&h<23.5);else if(d!==1)o=(h>=12&&h<15)||(h>=18.5&&h<22.5);
+var s=$("#status");s.textContent=o?"Open now":"Closed right now";s.className="badge "+(o?"open":"closed")})();
+$("#yr").textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
